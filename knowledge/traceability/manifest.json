@@ -1,7 +1,73 @@
 {
   "$comment": "Traceability knowledge graph: REQ <-> US <-> tests, plus screens (US <-> SCR -> states/components), decisions (US -> ADR) and lessons-learned edges. Edited in the same PR as the artifacts it links; validated by tools/aidlc-check.mjs; traceability-matrix.md is generated from it (never hand-edited).",
-  "requirements": {},
+  "requirements": {
+    "REQ-001": { "stories": [], "screens": ["SCR-001"] },
+    "REQ-002": { "stories": [], "screens": ["SCR-001"] },
+    "REQ-003": { "stories": [], "screens": ["SCR-001"] },
+    "REQ-004": { "stories": [], "screens": ["SCR-004"] },
+    "REQ-005": { "stories": [], "screens": ["SCR-004"] },
+    "REQ-006": { "stories": [], "screens": ["SCR-004"] },
+    "REQ-007": { "stories": [], "screens": ["SCR-002", "SCR-004"] },
+    "REQ-008": { "stories": [], "screens": ["SCR-002"] },
+    "REQ-009": { "stories": [], "screens": ["SCR-002"] },
+    "REQ-010": { "stories": [], "screens": ["SCR-002"] },
+    "REQ-011": { "stories": [], "screens": ["SCR-002"] },
+    "REQ-012": { "stories": [], "screens": ["SCR-002"] },
+    "REQ-013": { "stories": [], "screens": ["SCR-003"] },
+    "REQ-014": { "stories": [], "screens": ["SCR-003"] },
+    "REQ-015": { "stories": [], "screens": ["SCR-003"] },
+    "REQ-016": { "stories": [], "screens": ["SCR-005"] },
+    "REQ-017": { "stories": [], "screens": ["SCR-005"] },
+    "REQ-018": { "stories": [], "screens": ["SCR-005"] },
+    "REQ-019": { "stories": [], "screens": ["SCR-005"] },
+    "REQ-020": { "stories": [], "screens": ["SCR-005"] },
+    "REQ-021": { "stories": [], "screens": ["SCR-001", "SCR-002", "SCR-003", "SCR-004", "SCR-005"] },
+    "NFR-001": { "stories": [] },
+    "NFR-002": { "stories": [] },
+    "NFR-003": { "stories": [] },
+    "NFR-004": { "stories": [] },
+    "NFR-005": { "stories": [] },
+    "NFR-006": { "stories": [] },
+    "NFR-007": { "stories": [] },
+    "NFR-008": { "stories": [] }
+  },
   "stories": {},
-  "screens": {},
+  "screens": {
+    "SCR-001": {
+      "artifact": "inception/design/screens/SCR-001-sign-in.md",
+      "requirements": ["REQ-001", "REQ-002", "REQ-003", "REQ-021"],
+      "stories": [],
+      "states": ["ST-01", "ST-02", "ST-03", "ST-04"],
+      "components": []
+    },
+    "SCR-002": {
+      "artifact": "inception/design/screens/SCR-002-resident-browse-request.md",
+      "requirements": ["REQ-007", "REQ-008", "REQ-009", "REQ-010", "REQ-011", "REQ-012", "REQ-021"],
+      "stories": [],
+      "states": ["ST-01", "ST-02", "ST-03", "ST-04", "ST-05", "ST-06", "ST-07", "ST-08"],
+      "components": []
+    },
+    "SCR-003": {
+      "artifact": "inception/design/screens/SCR-003-resident-my-requests.md",
+      "requirements": ["REQ-013", "REQ-014", "REQ-015", "REQ-021"],
+      "stories": [],
+      "states": ["ST-01", "ST-02", "ST-03", "ST-04", "ST-05", "ST-06", "ST-07", "ST-08"],
+      "components": []
+    },
+    "SCR-004": {
+      "artifact": "inception/design/screens/SCR-004-admin-tool-types.md",
+      "requirements": ["REQ-004", "REQ-005", "REQ-006", "REQ-007", "REQ-021"],
+      "stories": [],
+      "states": ["ST-01", "ST-02", "ST-03", "ST-04", "ST-05", "ST-06", "ST-07", "ST-08", "ST-09", "ST-10", "ST-11"],
+      "components": []
+    },
+    "SCR-005": {
+      "artifact": "inception/design/screens/SCR-005-admin-request-review.md",
+      "requirements": ["REQ-016", "REQ-017", "REQ-018", "REQ-019", "REQ-020", "REQ-021"],
+      "stories": [],
+      "states": ["ST-01", "ST-02", "ST-03", "ST-04", "ST-05", "ST-06", "ST-07", "ST-08", "ST-09", "ST-10", "ST-11", "ST-12"],
+      "components": []
+    }
+  },
   "lessons": []
 }
